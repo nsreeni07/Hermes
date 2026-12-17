@@ -3,7 +3,7 @@ title: "Hermes"
 github: "https://github.com/nsreeni07/Hermes/"
 description: "A 1.7m dual-deployment rocket for both L1 and L2 certification flights, with two redundant flight computers each able to trigger deployment independently. The custom Polaris board also logs data and GPS, with LoRa telemetry in progress for live ground tracking.\n\n"
 created_at: "2026-11-10"
-total_time: "10h 18m"
+total_time: "12h 36m"
 ---
 
 # November 10, 2026: OpenRocket
@@ -38,7 +38,7 @@ Other than that I’m going to start making the BOM and finalizing the Cad.
 # November 10, 2026 (entry 3): Bom and cad
 <!-- fabricate:entry 2583 -->
 
-I did work on my cad and layed out how everything will work. I’m going to use u bolts to hold all the parachute lines together, and for the avionics bay I’m going to use 3/8 threaded rods and 0.5in bulkhead made of wood. Other than that I just have to finalize the BOM for the project and then submit and hopefully fix the whole pcb issue.
+I did work on my cad and layed out how everything will work. I’m going to use u bolts to hold all the parachute lines together, and for the avionics bay I’m going to use 3/8 threaded rods and 0.5in bulkhead made of wood. I modeled all of this into my onshape and used nuts to connect them in real life I'm going to need some threadlocker but my friend has some for that. I chose 3/8 because it works pretty well and many people use it and its very strong.  Other than that I just have to finalize the BOM for the project and then submit and hopefully fix the whole pcb issue.
 
 ![](https://fabricate.hackclub-assets.com/d0ca0623c66b6007d79b3cb09857beaf26454c3ed6de6366607f234d029cee6d/image-png/image.png)
 
@@ -97,3 +97,19 @@ So I had to change my BOM I dont know how fabricate code works I know they use a
 ![](https://fabricate.hackclub-assets.com/b1973ede7041928f4f4fb783710606d9cb5465b884e7aa3dbff6d237addfbd7c/image-png/Screenshot%202026-11-11%20090558.png)
 
 **Total time spent: 30m**
+
+# November 12, 2026: GoPro camera
+<!-- fabricate:entry 2691 -->
+
+OKay so I was searching on Ebay when I came across this listing for a gopro hero 5 with sd card and stuff for only $60 which is much cheaper than the runcam and it can do 4K and 30fps, I've seen some videos with bps space who broke a gopro down and added heatsinks for cooling, I'm going to decide wheter to go with the runcam or the gopro but its an option for now and would be a bit more difficult but it would get much better video quality.
+![](https://fabricate.hackclub-assets.com/ff6604b1dbce69436bdb3df5ffb73c5173b484dbf3a55d91a7adff9596fa254a/image-png/Screenshot%202026-11-12%20081535.png)
+
+**Total time spent: 6m**
+
+# December 17, 2026: Update
+<!-- fabricate:entry 6673 -->
+
+So Its'been a while but I had to make some changes, I was told to optimize my avionics sled, I'm not really sure how I can do that but I'm getting that printed by a friend so thats that, I didnt request funding for the pcb because there were obviously some mistakes i made and more importantly it was way out of my budget that Fabricate would fund me for. So I decided to remove the pcb. Moving on to the changes I obvisouly dont need any firmware because I'm not using the pcb, and for the wiring diagram There really isnt one the only wiring that happens is for the connections to battery and the drogue and main charges to from the quantum flight computer which I dont really need to show its already labeled on the quantum pcb. For Openrocket I changed my nomex blankets to mass components because setting them as streamers affected my altiuded and all sorts of things. Other than that I added a bit more to my journals wherever I could and I'm going to be submitting again and hoping for the best
+![](https://fabricate.hackclub-assets.com/f8afa8d69e38775fc940002c6603a483a3ad2855d8a0001375a82a3543b8bc57/image-png/image.png)
+
+**Total time spent: 2h 12m**
